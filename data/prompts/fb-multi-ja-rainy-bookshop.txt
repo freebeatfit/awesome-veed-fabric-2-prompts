@@ -1,0 +1,8 @@
+Portrait prompt:
+Square 50mm head-and-shoulders view of a 54-year-old Japanese man with gentle eyes and thin round metal eyeglasses, wearing an indigo cotton work jacket with a folded linen handkerchief peeking from the pocket. Standing front-facing inside a narrow wooden secondhand bookshop beside neat rows of unmarked clothbound volumes, a small brass counter bell, and rain beading on a wood-framed glass door. Even paper-lantern glow lights his sharp face and clear mouth with zero visible text.
+
+Script:
+雨の午後って、古本屋に入るのにいちばんいい時間なんですよね。傘をたたんで一息つくと、普段なら見過ごす棚の隅から、なんだか今の自分にぴったりの一冊が見つかるものです。奥でほうじ茶を淹れたばかりなので、濡れた靴を乾かしがてら、ゆっくり眺めていってください。
+
+Voice direction:
+54-year-old Japanese man, gentle unhurried Kyoto-tinged baritone, soft calm cadence. Pauses warmly before "ぴったり" and lingers kindly over "ゆっくり", shifting from quiet observation to comforting hospitality.

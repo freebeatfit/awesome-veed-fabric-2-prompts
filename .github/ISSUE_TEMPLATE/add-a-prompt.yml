@@ -1,0 +1,33 @@
+name: Add a VEED Fabric 2.0 recipe
+description: Share a recipe with a portrait prompt, script and voice direction.
+title: 'Add recipe: '
+body:
+  - type: input
+    id: source
+    attributes:
+      label: Source page
+      description: Link to the verified page that names VEED Fabric 2.0 and publishes the portrait prompt and script.
+      placeholder: https://example.com/fabric-2-recipe
+    validations:
+      required: true
+  - type: textarea
+    id: portrait-prompt
+    attributes:
+      label: Portrait prompt
+      description: Paste the image prompt exactly as published.
+    validations:
+      required: true
+  - type: textarea
+    id: script
+    attributes:
+      label: Exact spoken script
+      description: Paste the words spoken in the audio.
+    validations:
+      required: true
+  - type: textarea
+    id: voice
+    attributes:
+      label: Voice direction
+      description: Give age, tone, pace, pauses and emotion.
+    validations:
+      required: true

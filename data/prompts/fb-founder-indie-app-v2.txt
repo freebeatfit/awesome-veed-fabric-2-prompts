@@ -1,0 +1,8 @@
+Portrait prompt:
+Horizontal 50mm portrait of a 28-year-old man with curly dark brown hair, round wire-frame glasses, and an olive knit crewneck pushed up on one forearm. Seated facing forward at an oak desk beside a closed unbranded silver laptop, a brass banker's lamp, and a cork board pinned with blank cream index cards against exposed brick. Soft afternoon window light evenly illuminates his sharp features and clear mouth, with zero text, icons, or logos visible.
+
+Script:
+Every week someone emails asking when we'll bolt a chatbot or a team dashboard onto our note app. For version two, we went the opposite direction. We deleted fourteen cluttered settings panels, stripped out the loading spinner, and rebuilt offline sync so your notebook opens the instant your thumb hits the glass. Less noise, faster writing, same price, no new tier.
+
+Voice direction:
+28-year-old man, crisp understated Toronto tenor, brisk confident rhythm. Pauses before "deleted" and punches "instant", moving from wry fatigue over software bloat to sharp, clean satisfaction.

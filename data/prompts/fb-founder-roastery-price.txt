@@ -1,0 +1,8 @@
+Portrait prompt:
+A 45-year-old South Asian man with warm smile lines and a salt-and-pepper beard faces directly forward inside a brick coffee roastery, wearing a tan canvas work vest over mustard flannel with a brass cupping spoon tucked into his chest pocket. Plain burlap sacks, a matte-black drum roaster, and a metal cooling tray sit behind him under broad high-window daylight. Square 50mm medium close-up keeps his face sharp, evenly lit, and clear around the mouth, without any lettering or symbols.
+
+Script:
+Next Monday our whole-bean bags go up by two dollars. I wanted to tell you face to face instead of pulling that quiet trick where a roaster keeps the same price and shrinks the bag from twelve ounces down to ten. Green beans and freight cost more this harvest, and we refuse to cut corners on the farms we buy from. Same full weight, same roast, honest math.
+
+Voice direction:
+45-year-old man, grounded warm Chicago baritone, unhurried candid pace. Stresses "shrinks" with dry disapproval and lands evenly on "honest", moving from serious transparency to calm pride.
