@@ -3,8 +3,8 @@
 <a id="segmind-stage-manager"></a>
 ### Stage manager before curtain
 
-<a href="https://freebeat.ai/lip-sync-video?model=omnihuman-v2&utm_source=github&utm_medium=awesome&utm_campaign=veed-fabric-2&prompt_id=segmind-stage-manager"><img src="../previews/segmind-stage-manager.jpg" width="260" alt="Stage manager before curtain"></a>
-`VEED Fabric 2.0` · [Segmind](https://www.segmind.com/models/veed-fabric-2.0) · `16:9` · `en` · `1080p` · **9 s (measured)** · **[Try in Freebeat →](https://freebeat.ai/lip-sync-video?model=omnihuman-v2&utm_source=github&utm_medium=awesome&utm_campaign=veed-fabric-2&prompt_id=segmind-stage-manager)**
+<a href="https://freebeat.ai/veed-fabric-2-ai-video-generator?utm_source=github&utm_medium=awesome&utm_campaign=veed-fabric-2&prompt_id=segmind-stage-manager"><img src="../previews/segmind-stage-manager.jpg" width="260" alt="Stage manager before curtain"></a>
+`VEED Fabric 2.0` · [Segmind](https://www.segmind.com/models/veed-fabric-2.0) · `16:9` · `en` · `1080p` · **9 s (measured)** · **[Try in Freebeat →](https://freebeat.ai/veed-fabric-2-ai-video-generator?utm_source=github&utm_medium=awesome&utm_campaign=veed-fabric-2&prompt_id=segmind-stage-manager)**
 [Watch video](https://segmind-resources.s3.amazonaws.com/output/veed-fabric-2.0-example-output-88c606f8.mp4) · [Source image](https://segmind-resources.s3.amazonaws.com/input/veed-fabric-2.0-input-stage-manager-f3aa7c9a.jpg) · [Source audio](https://segmind-resources.s3.amazonaws.com/input/veed-fabric-2.0-input-five-minute-call-f9c198aa.mp3)
 
 **Script**
@@ -16,8 +16,8 @@ Five minutes to curtain! Brass bell and bread basket are on the props table. May
 <a id="segmind-felt-badger"></a>
 ### Felt badger puppet explains a sett
 
-<a href="https://freebeat.ai/lip-sync-video?model=omnihuman-v2&utm_source=github&utm_medium=awesome&utm_campaign=veed-fabric-2&prompt_id=segmind-felt-badger"><img src="../previews/segmind-felt-badger.jpg" width="260" alt="Felt badger puppet explains a sett"></a>
-`VEED Fabric 2.0` · [Segmind](https://www.segmind.com/models/veed-fabric-2.0) · `1:1` · `en` · `1080p` · **6 s (measured)** · **[Try in Freebeat →](https://freebeat.ai/lip-sync-video?model=omnihuman-v2&utm_source=github&utm_medium=awesome&utm_campaign=veed-fabric-2&prompt_id=segmind-felt-badger)**
+<a href="https://freebeat.ai/veed-fabric-2-ai-video-generator?utm_source=github&utm_medium=awesome&utm_campaign=veed-fabric-2&prompt_id=segmind-felt-badger"><img src="../previews/segmind-felt-badger.jpg" width="260" alt="Felt badger puppet explains a sett"></a>
+`VEED Fabric 2.0` · [Segmind](https://www.segmind.com/models/veed-fabric-2.0) · `1:1` · `en` · `1080p` · **6 s (measured)** · **[Try in Freebeat →](https://freebeat.ai/veed-fabric-2-ai-video-generator?utm_source=github&utm_medium=awesome&utm_campaign=veed-fabric-2&prompt_id=segmind-felt-badger)**
 [Watch video](https://segmind-resources.s3.amazonaws.com/output/veed-fabric-2.0-example-puppet-character-square-44a746aa.mp4) · [Source image](https://segmind-resources.s3.amazonaws.com/input/veed-fabric-2.0-example-puppet-character-square-9aae472e.jpg) · [Source audio](https://segmind-resources.s3.amazonaws.com/input/veed-fabric-2.0-example-puppet-character-square-04d869fe.mp3)
 
 **Script**
@@ -29,7 +29,7 @@ Badgers dig the biggest burrows in the whole wood. Some setts are a hundred year
 <a id="fb-story-laundromat-brass-key"></a>
 ### Machine Four and the Brass Key
 
-`VEED Fabric 2.0` · Freebeat · `16:9` · `en` · **about 91 s** · **[Try in Freebeat →](https://freebeat.ai/lip-sync-video?model=omnihuman-v2&utm_source=github&utm_medium=awesome&utm_campaign=veed-fabric-2&prompt_id=fb-story-laundromat-brass-key)**
+`VEED Fabric 2.0` · Freebeat · `16:9` · `en` · **about 91 s** · **[Try in Freebeat →](https://freebeat.ai/veed-fabric-2-ai-video-generator?utm_source=github&utm_medium=awesome&utm_campaign=veed-fabric-2&prompt_id=fb-story-laundromat-brass-key)**
 
 **Portrait prompt**
 
@@ -56,7 +56,7 @@ People leave strange things inside washing machines when it's past midnight. Sin
 <a id="fb-story-dented-pocket-watch"></a>
 ### The Dent I Refused to Polish
 
-`VEED Fabric 2.0` · Freebeat · `16:9` · `en` · **about 92 s** · **[Try in Freebeat →](https://freebeat.ai/lip-sync-video?model=omnihuman-v2&utm_source=github&utm_medium=awesome&utm_campaign=veed-fabric-2&prompt_id=fb-story-dented-pocket-watch)**
+`VEED Fabric 2.0` · Freebeat · `16:9` · `en` · **about 92 s** · **[Try in Freebeat →](https://freebeat.ai/veed-fabric-2-ai-video-generator?utm_source=github&utm_medium=awesome&utm_campaign=veed-fabric-2&prompt_id=fb-story-dented-pocket-watch)**
 
 **Portrait prompt**
 
@@ -83,7 +83,7 @@ Almost everyone who slides an heirloom across my bench asks the exact same thing
 <a id="fb-story-elevator-stranger"></a>
 ### Eleven Minutes With a Birthday Cake
 
-`VEED Fabric 2.0` · Freebeat · `9:16` · `en` · **about 27 s** · **[Try in Freebeat →](https://freebeat.ai/lip-sync-video?model=omnihuman-v2&utm_source=github&utm_medium=awesome&utm_campaign=veed-fabric-2&prompt_id=fb-story-elevator-stranger)**
+`VEED Fabric 2.0` · Freebeat · `9:16` · `en` · **about 27 s** · **[Try in Freebeat →](https://freebeat.ai/veed-fabric-2-ai-video-generator?utm_source=github&utm_medium=awesome&utm_campaign=veed-fabric-2&prompt_id=fb-story-elevator-stranger)**
 
 **Portrait prompt**
 
@@ -106,7 +106,7 @@ Got stuck between floors nine and ten for eleven minutes tonight with a total st
 <a id="fb-story-bus-driver-last-stop"></a>
 ### The Midnight Route Regulars
 
-`VEED Fabric 2.0` · Freebeat · `9:16` · `en` · **about 26 s** · **[Try in Freebeat →](https://freebeat.ai/lip-sync-video?model=omnihuman-v2&utm_source=github&utm_medium=awesome&utm_campaign=veed-fabric-2&prompt_id=fb-story-bus-driver-last-stop)**
+`VEED Fabric 2.0` · Freebeat · `9:16` · `en` · **about 26 s** · **[Try in Freebeat →](https://freebeat.ai/veed-fabric-2-ai-video-generator?utm_source=github&utm_medium=awesome&utm_campaign=veed-fabric-2&prompt_id=fb-story-bus-driver-last-stop)**
 
 **Portrait prompt**
 
@@ -129,7 +129,7 @@ Everybody assumes driving the midnight bus is the loneliest shift in town. Hones
 <a id="fb-story-attic-chess-set"></a>
 ### The Unfinished Napkin Game
 
-`VEED Fabric 2.0` · Freebeat · `1:1` · `en` · **about 28 s** · **[Try in Freebeat →](https://freebeat.ai/lip-sync-video?model=omnihuman-v2&utm_source=github&utm_medium=awesome&utm_campaign=veed-fabric-2&prompt_id=fb-story-attic-chess-set)**
+`VEED Fabric 2.0` · Freebeat · `1:1` · `en` · **about 28 s** · **[Try in Freebeat →](https://freebeat.ai/veed-fabric-2-ai-video-generator?utm_source=github&utm_medium=awesome&utm_campaign=veed-fabric-2&prompt_id=fb-story-attic-chess-set)**
 
 **Portrait prompt**
 

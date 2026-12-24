@@ -3,8 +3,8 @@
 <a id="segmind-knitwear"></a>
 ### Knitwear detail in the studio
 
-<a href="https://freebeat.ai/lip-sync-video?model=omnihuman-v2&utm_source=github&utm_medium=awesome&utm_campaign=veed-fabric-2&prompt_id=segmind-knitwear"><img src="../previews/segmind-knitwear.jpg" width="260" alt="Knitwear detail in the studio"></a>
-`VEED Fabric 2.0` · [Segmind](https://www.segmind.com/models/veed-fabric-2.0) · `9:16` · `en` · `2K` · **6 s (measured)** · **[Try in Freebeat →](https://freebeat.ai/lip-sync-video?model=omnihuman-v2&utm_source=github&utm_medium=awesome&utm_campaign=veed-fabric-2&prompt_id=segmind-knitwear)**
+<a href="https://freebeat.ai/veed-fabric-2-ai-video-generator?utm_source=github&utm_medium=awesome&utm_campaign=veed-fabric-2&prompt_id=segmind-knitwear"><img src="../previews/segmind-knitwear.jpg" width="260" alt="Knitwear detail in the studio"></a>
+`VEED Fabric 2.0` · [Segmind](https://www.segmind.com/models/veed-fabric-2.0) · `9:16` · `en` · `2K` · **6 s (measured)** · **[Try in Freebeat →](https://freebeat.ai/veed-fabric-2-ai-video-generator?utm_source=github&utm_medium=awesome&utm_campaign=veed-fabric-2&prompt_id=segmind-knitwear)**
 [Watch video](https://segmind-resources.s3.amazonaws.com/output/veed-fabric-2.0-example-2k-detail-vertical-c951c88e.mp4) · [Source image](https://segmind-resources.s3.amazonaws.com/input/veed-fabric-2.0-example-2k-detail-vertical-e6f7ac1a.jpg) · [Source audio](https://segmind-resources.s3.amazonaws.com/input/veed-fabric-2.0-example-2k-detail-vertical-71c1ce7a.mp3)
 
 **Script**
@@ -16,7 +16,7 @@ This jumper is knitted from undyed Shetland wool. No bleach, no dye. Pull the cu
 <a id="fb-cast-iron-scrubber"></a>
 ### Chainmail Scrubber Confession
 
-`VEED Fabric 2.0` · Freebeat · `9:16` · `en` · **about 24 s** · **[Try in Freebeat →](https://freebeat.ai/lip-sync-video?model=omnihuman-v2&utm_source=github&utm_medium=awesome&utm_campaign=veed-fabric-2&prompt_id=fb-cast-iron-scrubber)**
+`VEED Fabric 2.0` · Freebeat · `9:16` · `en` · **about 24 s** · **[Try in Freebeat →](https://freebeat.ai/veed-fabric-2-ai-video-generator?utm_source=github&utm_medium=awesome&utm_campaign=veed-fabric-2&prompt_id=fb-cast-iron-scrubber)**
 
 **Portrait prompt**
 
@@ -39,7 +39,7 @@ I swore I'd never drag metal rings across my favorite cast iron. Looked reckless
 <a id="fb-foldable-camping-kettle"></a>
 ### Flat-Pack Trail Kettle
 
-`VEED Fabric 2.0` · Freebeat · `9:16` · `en` · **about 24 s** · **[Try in Freebeat →](https://freebeat.ai/lip-sync-video?model=omnihuman-v2&utm_source=github&utm_medium=awesome&utm_campaign=veed-fabric-2&prompt_id=fb-foldable-camping-kettle)**
+`VEED Fabric 2.0` · Freebeat · `9:16` · `en` · **about 24 s** · **[Try in Freebeat →](https://freebeat.ai/veed-fabric-2-ai-video-generator?utm_source=github&utm_medium=awesome&utm_campaign=veed-fabric-2&prompt_id=fb-foldable-camping-kettle)**
 
 **Portrait prompt**
 
@@ -62,7 +62,7 @@ Cold camp coffee at six in the morning ruins a perfectly good hike. I used to le
 <a id="fb-silent-desk-fan"></a>
 ### Whisper-Quiet Desk Fan
 
-`VEED Fabric 2.0` · Freebeat · `9:16` · `en` · **about 24 s** · **[Try in Freebeat →](https://freebeat.ai/lip-sync-video?model=omnihuman-v2&utm_source=github&utm_medium=awesome&utm_campaign=veed-fabric-2&prompt_id=fb-silent-desk-fan)**
+`VEED Fabric 2.0` · Freebeat · `9:16` · `en` · **about 24 s** · **[Try in Freebeat →](https://freebeat.ai/veed-fabric-2-ai-video-generator?utm_source=github&utm_medium=awesome&utm_campaign=veed-fabric-2&prompt_id=fb-silent-desk-fan)**
 
 **Portrait prompt**
 
@@ -85,7 +85,7 @@ My old desk fan sounded like a leaf blower every time I hit record, so I either 
 <a id="fb-magnetic-cable-tray"></a>
 ### Under-Desk Cord Tamer
 
-`VEED Fabric 2.0` · Freebeat · `1:1` · `en` · **about 25 s** · **[Try in Freebeat →](https://freebeat.ai/lip-sync-video?model=omnihuman-v2&utm_source=github&utm_medium=awesome&utm_campaign=veed-fabric-2&prompt_id=fb-magnetic-cable-tray)**
+`VEED Fabric 2.0` · Freebeat · `1:1` · `en` · **about 25 s** · **[Try in Freebeat →](https://freebeat.ai/veed-fabric-2-ai-video-generator?utm_source=github&utm_medium=awesome&utm_campaign=veed-fabric-2&prompt_id=fb-magnetic-cable-tray)**
 
 **Portrait prompt**
 
@@ -108,7 +108,7 @@ For six years the space under my desk looked like a nest of angry black pasta. E
 <a id="fb-heel-balm-stick"></a>
 ### No-Mess Beeswax Heel Stick
 
-`VEED Fabric 2.0` · Freebeat · `9:16` · `en` · **about 25 s** · **[Try in Freebeat →](https://freebeat.ai/lip-sync-video?model=omnihuman-v2&utm_source=github&utm_medium=awesome&utm_campaign=veed-fabric-2&prompt_id=fb-heel-balm-stick)**
+`VEED Fabric 2.0` · Freebeat · `9:16` · `en` · **about 25 s** · **[Try in Freebeat →](https://freebeat.ai/veed-fabric-2-ai-video-generator?utm_source=github&utm_medium=awesome&utm_campaign=veed-fabric-2&prompt_id=fb-heel-balm-stick)**
 
 **Portrait prompt**
 

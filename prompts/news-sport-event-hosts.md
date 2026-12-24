@@ -3,7 +3,7 @@
 <a id="fb-host-marathon-finish"></a>
 ### Rain-Soaked Finish Line Report
 
-`VEED Fabric 2.0` · Freebeat · `16:9` · `en` · **about 27 s** · **[Try in Freebeat →](https://freebeat.ai/lip-sync-video?model=omnihuman-v2&utm_source=github&utm_medium=awesome&utm_campaign=veed-fabric-2&prompt_id=fb-host-marathon-finish)**
+`VEED Fabric 2.0` · Freebeat · `16:9` · `en` · **about 27 s** · **[Try in Freebeat →](https://freebeat.ai/veed-fabric-2-ai-video-generator?utm_source=github&utm_medium=awesome&utm_campaign=veed-fabric-2&prompt_id=fb-host-marathon-finish)**
 
 **Portrait prompt**
 
@@ -26,7 +26,7 @@ What a finish down here by the water! Freezing drizzle, a stiff headwind off the
 <a id="fb-host-night-market-live"></a>
 ### Night Market Street Bite Tour
 
-`VEED Fabric 2.0` · Freebeat · `9:16` · `en` · **about 24 s** · **[Try in Freebeat →](https://freebeat.ai/lip-sync-video?model=omnihuman-v2&utm_source=github&utm_medium=awesome&utm_campaign=veed-fabric-2&prompt_id=fb-host-night-market-live)**
+`VEED Fabric 2.0` · Freebeat · `9:16` · `en` · **about 24 s** · **[Try in Freebeat →](https://freebeat.ai/veed-fabric-2-ai-video-generator?utm_source=github&utm_medium=awesome&utm_campaign=veed-fabric-2&prompt_id=fb-host-night-market-live)**
 
 **Portrait prompt**
 
@@ -49,7 +49,7 @@ Can you smell the charcoal through the screen yet? Three blocks of sizzling scal
 <a id="fb-host-robotics-finals"></a>
 ### Pit-Crew Comeback at the Finals
 
-`VEED Fabric 2.0` · Freebeat · `16:9` · `en` · **about 25 s** · **[Try in Freebeat →](https://freebeat.ai/lip-sync-video?model=omnihuman-v2&utm_source=github&utm_medium=awesome&utm_campaign=veed-fabric-2&prompt_id=fb-host-robotics-finals)**
+`VEED Fabric 2.0` · Freebeat · `16:9` · `en` · **about 25 s** · **[Try in Freebeat →](https://freebeat.ai/veed-fabric-2-ai-video-generator?utm_source=github&utm_medium=awesome&utm_campaign=veed-fabric-2&prompt_id=fb-host-robotics-finals)**
 
 **Portrait prompt**
 
@@ -72,7 +72,7 @@ Two minutes left on the arena clock and nobody in these bleachers is sitting dow
 <a id="fb-host-harbor-weather-brief"></a>
 ### Sunrise Marina Weather Check
 
-`VEED Fabric 2.0` · Freebeat · `1:1` · `en` · **about 27 s** · **[Try in Freebeat →](https://freebeat.ai/lip-sync-video?model=omnihuman-v2&utm_source=github&utm_medium=awesome&utm_campaign=veed-fabric-2&prompt_id=fb-host-harbor-weather-brief)**
+`VEED Fabric 2.0` · Freebeat · `1:1` · `en` · **about 27 s** · **[Try in Freebeat →](https://freebeat.ai/veed-fabric-2-ai-video-generator?utm_source=github&utm_medium=awesome&utm_campaign=veed-fabric-2&prompt_id=fb-host-harbor-weather-brief)**
 
 **Portrait prompt**
 

@@ -3,7 +3,7 @@
 <a id="fb-mascot-felt-pigeon-briefing"></a>
 ### Rookie Pigeon Patio Orientation
 
-`VEED Fabric 2.0` · Freebeat · `16:9` · `en` · **about 80 s** · **[Try in Freebeat →](https://freebeat.ai/lip-sync-video?model=omnihuman-v2&utm_source=github&utm_medium=awesome&utm_campaign=veed-fabric-2&prompt_id=fb-mascot-felt-pigeon-briefing)**
+`VEED Fabric 2.0` · Freebeat · `16:9` · `en` · **about 80 s** · **[Try in Freebeat →](https://freebeat.ai/veed-fabric-2-ai-video-generator?utm_source=github&utm_medium=awesome&utm_campaign=veed-fabric-2&prompt_id=fb-mascot-felt-pigeon-briefing)**
 
 **Portrait prompt**
 
@@ -30,7 +30,7 @@ Gruff 50-something New Jersey street-smart baritone, snappy sergeant cadence. Sn
 <a id="fb-mascot-terracotta-teapot"></a>
 ### Stop Boiling Your Green Tea
 
-`VEED Fabric 2.0` · Freebeat · `1:1` · `en` · **about 25 s** · **[Try in Freebeat →](https://freebeat.ai/lip-sync-video?model=omnihuman-v2&utm_source=github&utm_medium=awesome&utm_campaign=veed-fabric-2&prompt_id=fb-mascot-terracotta-teapot)**
+`VEED Fabric 2.0` · Freebeat · `1:1` · `en` · **about 25 s** · **[Try in Freebeat →](https://freebeat.ai/veed-fabric-2-ai-video-generator?utm_source=github&utm_medium=awesome&utm_campaign=veed-fabric-2&prompt_id=fb-mascot-terracotta-teapot)**
 
 **Portrait prompt**
 
@@ -53,7 +53,7 @@ Polite 60-year-old British clay-character tenor, soothing unhurried tempo. Cluck
 <a id="fb-mascot-origami-fox"></a>
 ### Life Tips From a Paper Fox
 
-`VEED Fabric 2.0` · Freebeat · `9:16` · `en` · **about 25 s** · **[Try in Freebeat →](https://freebeat.ai/lip-sync-video?model=omnihuman-v2&utm_source=github&utm_medium=awesome&utm_campaign=veed-fabric-2&prompt_id=fb-mascot-origami-fox)**
+`VEED Fabric 2.0` · Freebeat · `9:16` · `en` · **about 25 s** · **[Try in Freebeat →](https://freebeat.ai/veed-fabric-2-ai-video-generator?utm_source=github&utm_medium=awesome&utm_campaign=veed-fabric-2&prompt_id=fb-mascot-origami-fox)**
 
 **Portrait prompt**
 
@@ -76,7 +76,7 @@ Being made of crisp orange paper sounds classy until someone sets an iced drink 
 <a id="fb-mascot-sock-puppet-dragon"></a>
 ### Confessions of a Radiator Dragon
 
-`VEED Fabric 2.0` · Freebeat · `9:16` · `en` · **about 22 s** · **[Try in Freebeat →](https://freebeat.ai/lip-sync-video?model=omnihuman-v2&utm_source=github&utm_medium=awesome&utm_campaign=veed-fabric-2&prompt_id=fb-mascot-sock-puppet-dragon)**
+`VEED Fabric 2.0` · Freebeat · `9:16` · `en` · **about 22 s** · **[Try in Freebeat →](https://freebeat.ai/veed-fabric-2-ai-video-generator?utm_source=github&utm_medium=awesome&utm_campaign=veed-fabric-2&prompt_id=fb-mascot-sock-puppet-dragon)**
 
 **Portrait prompt**
 
@@ -99,7 +99,7 @@ Playful cartoon baritone shifting to squeaky sheepish tenor, energetic theatrica
 <a id="fb-mascot-watercolor-cactus"></a>
 ### Pep Talk From the Windowsill
 
-`VEED Fabric 2.0` · Freebeat · `1:1` · `en` · **about 27 s** · **[Try in Freebeat →](https://freebeat.ai/lip-sync-video?model=omnihuman-v2&utm_source=github&utm_medium=awesome&utm_campaign=veed-fabric-2&prompt_id=fb-mascot-watercolor-cactus)**
+`VEED Fabric 2.0` · Freebeat · `1:1` · `en` · **about 27 s** · **[Try in Freebeat →](https://freebeat.ai/veed-fabric-2-ai-video-generator?utm_source=github&utm_medium=awesome&utm_campaign=veed-fabric-2&prompt_id=fb-mascot-watercolor-cactus)**
 
 **Portrait prompt**
 

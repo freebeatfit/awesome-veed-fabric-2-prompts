@@ -3,7 +3,7 @@
 <a id="fb-multi-es-tapas-tip"></a>
 ### Secreto de Barra: Gambas al Ajillo
 
-`VEED Fabric 2.0` · Freebeat · `9:16` · `es` · **about 23 s** · **[Try in Freebeat →](https://freebeat.ai/lip-sync-video?model=omnihuman-v2&utm_source=github&utm_medium=awesome&utm_campaign=veed-fabric-2&prompt_id=fb-multi-es-tapas-tip)**
+`VEED Fabric 2.0` · Freebeat · `9:16` · `es` · **about 23 s** · **[Try in Freebeat →](https://freebeat.ai/veed-fabric-2-ai-video-generator?utm_source=github&utm_medium=awesome&utm_campaign=veed-fabric-2&prompt_id=fb-multi-es-tapas-tip)**
 
 **Portrait prompt**
 
@@ -32,7 +32,7 @@ Hey, a bar-counter secret almost nobody respects at home. For great garlic shrim
 <a id="fb-multi-pt-feira-pastel"></a>
 ### Pastel Quentinho de Domingo na Feira
 
-`VEED Fabric 2.0` · Freebeat · `9:16` · `pt` · **about 22 s** · **[Try in Freebeat →](https://freebeat.ai/lip-sync-video?model=omnihuman-v2&utm_source=github&utm_medium=awesome&utm_campaign=veed-fabric-2&prompt_id=fb-multi-pt-feira-pastel)**
+`VEED Fabric 2.0` · Freebeat · `9:16` · `pt` · **about 22 s** · **[Try in Freebeat →](https://freebeat.ai/veed-fabric-2-ai-video-generator?utm_source=github&utm_medium=awesome&utm_campaign=veed-fabric-2&prompt_id=fb-multi-pt-feira-pastel)**
 
 **Portrait prompt**
 
@@ -61,7 +61,7 @@ Everyone, just look at this crisp pastry coming fresh out of the fryer right now
 <a id="fb-multi-ja-rainy-bookshop"></a>
 ### Rainy Afternoon at the Bookshop
 
-`VEED Fabric 2.0` · Freebeat · `1:1` · `ja` · **about 21 s** · **[Try in Freebeat →](https://freebeat.ai/lip-sync-video?model=omnihuman-v2&utm_source=github&utm_medium=awesome&utm_campaign=veed-fabric-2&prompt_id=fb-multi-ja-rainy-bookshop)**
+`VEED Fabric 2.0` · Freebeat · `1:1` · `ja` · **about 21 s** · **[Try in Freebeat →](https://freebeat.ai/veed-fabric-2-ai-video-generator?utm_source=github&utm_medium=awesome&utm_campaign=veed-fabric-2&prompt_id=fb-multi-ja-rainy-bookshop)**
 
 **Portrait prompt**
 
@@ -90,7 +90,7 @@ A rainy afternoon is really the best time to step into a secondhand bookshop, is
 <a id="fb-multi-ko-late-night-ramyeon"></a>
 ### Eleven P.M. Studio Noodles
 
-`VEED Fabric 2.0` · Freebeat · `9:16` · `ko` · **about 16 s** · **[Try in Freebeat →](https://freebeat.ai/lip-sync-video?model=omnihuman-v2&utm_source=github&utm_medium=awesome&utm_campaign=veed-fabric-2&prompt_id=fb-multi-ko-late-night-ramyeon)**
+`VEED Fabric 2.0` · Freebeat · `9:16` · `ko` · **about 16 s** · **[Try in Freebeat →](https://freebeat.ai/veed-fabric-2-ai-video-generator?utm_source=github&utm_medium=awesome&utm_campaign=veed-fabric-2&prompt_id=fb-multi-ko-late-night-ramyeon)**
 
 **Portrait prompt**
 

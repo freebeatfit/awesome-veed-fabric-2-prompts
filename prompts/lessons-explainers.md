@@ -3,8 +3,8 @@
 <a id="segmind-lesson-narrator"></a>
 ### Lesson narrator on stained glass
 
-<a href="https://freebeat.ai/lip-sync-video?model=omnihuman-v2&utm_source=github&utm_medium=awesome&utm_campaign=veed-fabric-2&prompt_id=segmind-lesson-narrator"><img src="../previews/segmind-lesson-narrator.jpg" width="260" alt="Lesson narrator on stained glass"></a>
-`VEED Fabric 2.0` · [Segmind](https://www.segmind.com/models/veed-fabric-2.0) · `16:9` · `en` · `720p` · **9 s (measured)** · **[Try in Freebeat →](https://freebeat.ai/lip-sync-video?model=omnihuman-v2&utm_source=github&utm_medium=awesome&utm_campaign=veed-fabric-2&prompt_id=segmind-lesson-narrator)**
+<a href="https://freebeat.ai/veed-fabric-2-ai-video-generator?utm_source=github&utm_medium=awesome&utm_campaign=veed-fabric-2&prompt_id=segmind-lesson-narrator"><img src="../previews/segmind-lesson-narrator.jpg" width="260" alt="Lesson narrator on stained glass"></a>
+`VEED Fabric 2.0` · [Segmind](https://www.segmind.com/models/veed-fabric-2.0) · `16:9` · `en` · `720p` · **9 s (measured)** · **[Try in Freebeat →](https://freebeat.ai/veed-fabric-2-ai-video-generator?utm_source=github&utm_medium=awesome&utm_campaign=veed-fabric-2&prompt_id=segmind-lesson-narrator)**
 [Watch video](https://segmind-resources.s3.amazonaws.com/output/veed-fabric-2.0-example-720p-lesson-dca47efc.mp4) · [Source image](https://segmind-resources.s3.amazonaws.com/input/veed-fabric-2.0-example-720p-lesson-22b672d4.jpg) · [Source audio](https://segmind-resources.s3.amazonaws.com/input/veed-fabric-2.0-example-720p-lesson-dea08dec.mp3)
 
 **Script**
@@ -16,7 +16,7 @@ Before flying buttresses, big windows meant weak walls. Brace the wall from outs
 <a id="fb-lesson-wet-sand-physics"></a>
 ### Why Wet Sand Turns Pale Under Your Foot
 
-`VEED Fabric 2.0` · Freebeat · `16:9` · `en` · **about 85 s** · **[Try in Freebeat →](https://freebeat.ai/lip-sync-video?model=omnihuman-v2&utm_source=github&utm_medium=awesome&utm_campaign=veed-fabric-2&prompt_id=fb-lesson-wet-sand-physics)**
+`VEED Fabric 2.0` · Freebeat · `16:9` · `en` · **about 85 s** · **[Try in Freebeat →](https://freebeat.ai/veed-fabric-2-ai-video-generator?utm_source=github&utm_medium=awesome&utm_campaign=veed-fabric-2&prompt_id=fb-lesson-wet-sand-physics)**
 
 **Portrait prompt**
 
@@ -43,7 +43,7 @@ Next time you walk barefoot near the surf, watch the wet sand right around your 
 <a id="fb-lesson-octopus-hearts"></a>
 ### Why Octopuses Hate Swimming
 
-`VEED Fabric 2.0` · Freebeat · `9:16` · `en` · **about 79 s** · **[Try in Freebeat →](https://freebeat.ai/lip-sync-video?model=omnihuman-v2&utm_source=github&utm_medium=awesome&utm_campaign=veed-fabric-2&prompt_id=fb-lesson-octopus-hearts)**
+`VEED Fabric 2.0` · Freebeat · `9:16` · `en` · **about 79 s** · **[Try in Freebeat →](https://freebeat.ai/veed-fabric-2-ai-video-generator?utm_source=github&utm_medium=awesome&utm_campaign=veed-fabric-2&prompt_id=fb-lesson-octopus-hearts)**
 
 **Portrait prompt**
 
@@ -70,7 +70,7 @@ If you ever watch an octopus in a tide pool, you'll notice it almost always craw
 <a id="fb-lesson-onion-tears"></a>
 ### The Real Reason Onions Make You Cry
 
-`VEED Fabric 2.0` · Freebeat · `9:16` · `en` · **about 30 s** · **[Try in Freebeat →](https://freebeat.ai/lip-sync-video?model=omnihuman-v2&utm_source=github&utm_medium=awesome&utm_campaign=veed-fabric-2&prompt_id=fb-lesson-onion-tears)**
+`VEED Fabric 2.0` · Freebeat · `9:16` · `en` · **about 30 s** · **[Try in Freebeat →](https://freebeat.ai/veed-fabric-2-ai-video-generator?utm_source=github&utm_medium=awesome&utm_campaign=veed-fabric-2&prompt_id=fb-lesson-onion-tears)**
 
 **Portrait prompt**
 
@@ -93,7 +93,7 @@ Chewing gum while chopping onions won't save you, and nothing about crying means
 <a id="fb-lesson-coffee-bloom"></a>
 ### Why Fresh Coffee Grounds Puff Up
 
-`VEED Fabric 2.0` · Freebeat · `1:1` · `en` · **about 29 s** · **[Try in Freebeat →](https://freebeat.ai/lip-sync-video?model=omnihuman-v2&utm_source=github&utm_medium=awesome&utm_campaign=veed-fabric-2&prompt_id=fb-lesson-coffee-bloom)**
+`VEED Fabric 2.0` · Freebeat · `1:1` · `en` · **about 29 s** · **[Try in Freebeat →](https://freebeat.ai/veed-fabric-2-ai-video-generator?utm_source=github&utm_medium=awesome&utm_campaign=veed-fabric-2&prompt_id=fb-lesson-coffee-bloom)**
 
 **Portrait prompt**
 
@@ -116,7 +116,7 @@ Ever notice how freshly ground coffee puffs up like a muffin top the second hot 
 <a id="fb-lesson-thunder-rumble"></a>
 ### Why Thunder Rolls Instead of Cracking
 
-`VEED Fabric 2.0` · Freebeat · `16:9` · `en` · **about 26 s** · **[Try in Freebeat →](https://freebeat.ai/lip-sync-video?model=omnihuman-v2&utm_source=github&utm_medium=awesome&utm_campaign=veed-fabric-2&prompt_id=fb-lesson-thunder-rumble)**
+`VEED Fabric 2.0` · Freebeat · `16:9` · `en` · **about 26 s** · **[Try in Freebeat →](https://freebeat.ai/veed-fabric-2-ai-video-generator?utm_source=github&utm_medium=awesome&utm_campaign=veed-fabric-2&prompt_id=fb-lesson-thunder-rumble)**
 
 **Portrait prompt**
 

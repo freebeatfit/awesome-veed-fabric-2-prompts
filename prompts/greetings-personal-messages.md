@@ -3,7 +3,7 @@
 <a id="fb-greeting-grandma-birthday"></a>
 ### Grandma&#x27;s Twenty-Fifth Birthday Note
 
-`VEED Fabric 2.0` · Freebeat · `9:16` · `en` · **about 25 s** · **[Try in Freebeat →](https://freebeat.ai/lip-sync-video?model=omnihuman-v2&utm_source=github&utm_medium=awesome&utm_campaign=veed-fabric-2&prompt_id=fb-greeting-grandma-birthday)**
+`VEED Fabric 2.0` · Freebeat · `9:16` · `en` · **about 25 s** · **[Try in Freebeat →](https://freebeat.ai/veed-fabric-2-ai-video-generator?utm_source=github&utm_medium=awesome&utm_campaign=veed-fabric-2&prompt_id=fb-greeting-grandma-birthday)**
 
 **Portrait prompt**
 
@@ -26,7 +26,7 @@ Happy twenty-fifth birthday, sweetheart. I baked your favorite sweet buns this m
 <a id="fb-greeting-wedding-toast-proxy"></a>
 ### Long-Distance Best Friend Toast
 
-`VEED Fabric 2.0` · Freebeat · `16:9` · `en` · **about 26 s** · **[Try in Freebeat →](https://freebeat.ai/lip-sync-video?model=omnihuman-v2&utm_source=github&utm_medium=awesome&utm_campaign=veed-fabric-2&prompt_id=fb-greeting-wedding-toast-proxy)**
+`VEED Fabric 2.0` · Freebeat · `16:9` · `en` · **about 26 s** · **[Try in Freebeat →](https://freebeat.ai/veed-fabric-2-ai-video-generator?utm_source=github&utm_medium=awesome&utm_campaign=veed-fabric-2&prompt_id=fb-greeting-wedding-toast-proxy)**
 
 **Portrait prompt**
 
@@ -49,7 +49,7 @@ I'm so sorry a burst airport water main stranded me three time zones away from y
 <a id="fb-greeting-new-neighbor-welcome"></a>
 ### Plum Jam From Next Door
 
-`VEED Fabric 2.0` · Freebeat · `1:1` · `en` · **about 26 s** · **[Try in Freebeat →](https://freebeat.ai/lip-sync-video?model=omnihuman-v2&utm_source=github&utm_medium=awesome&utm_campaign=veed-fabric-2&prompt_id=fb-greeting-new-neighbor-welcome)**
+`VEED Fabric 2.0` · Freebeat · `1:1` · `en` · **about 26 s** · **[Try in Freebeat →](https://freebeat.ai/veed-fabric-2-ai-video-generator?utm_source=github&utm_medium=awesome&utm_campaign=veed-fabric-2&prompt_id=fb-greeting-new-neighbor-welcome)**
 
 **Portrait prompt**
 
@@ -72,7 +72,7 @@ Welcome to the block! I saw the moving truck pull out an hour ago and figured th
 <a id="fb-greeting-graduation-pep"></a>
 ### Uncle&#x27;s Graduation Morning Message
 
-`VEED Fabric 2.0` · Freebeat · `9:16` · `en` · **about 25 s** · **[Try in Freebeat →](https://freebeat.ai/lip-sync-video?model=omnihuman-v2&utm_source=github&utm_medium=awesome&utm_campaign=veed-fabric-2&prompt_id=fb-greeting-graduation-pep)**
+`VEED Fabric 2.0` · Freebeat · `9:16` · `en` · **about 25 s** · **[Try in Freebeat →](https://freebeat.ai/veed-fabric-2-ai-video-generator?utm_source=github&utm_medium=awesome&utm_campaign=veed-fabric-2&prompt_id=fb-greeting-graduation-pep)**
 
 **Portrait prompt**
 

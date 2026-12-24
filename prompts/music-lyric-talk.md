@@ -3,7 +3,7 @@
 <a id="fb-music-radiator-lyric-story"></a>
 ### The Three A.M. Radiator Chorus
 
-`VEED Fabric 2.0` · Freebeat · `16:9` · `en` · **about 85 s** · **[Try in Freebeat →](https://freebeat.ai/lip-sync-video?model=omnihuman-v2&utm_source=github&utm_medium=awesome&utm_campaign=veed-fabric-2&prompt_id=fb-music-radiator-lyric-story)**
+`VEED Fabric 2.0` · Freebeat · `16:9` · `en` · **about 85 s** · **[Try in Freebeat →](https://freebeat.ai/veed-fabric-2-ai-video-generator?utm_source=github&utm_medium=awesome&utm_campaign=veed-fabric-2&prompt_id=fb-music-radiator-lyric-story)**
 
 **Portrait prompt**
 
@@ -30,7 +30,7 @@ I spent two solid weeks trying to write the chorus for this song, and every sing
 <a id="fb-music-song-intro-ballad"></a>
 ### Before You Press Play on Track Four
 
-`VEED Fabric 2.0` · Freebeat · `9:16` · `en` · **about 27 s** · **[Try in Freebeat →](https://freebeat.ai/lip-sync-video?model=omnihuman-v2&utm_source=github&utm_medium=awesome&utm_campaign=veed-fabric-2&prompt_id=fb-music-song-intro-ballad)**
+`VEED Fabric 2.0` · Freebeat · `9:16` · `en` · **about 27 s** · **[Try in Freebeat →](https://freebeat.ai/veed-fabric-2-ai-video-generator?utm_source=github&utm_medium=awesome&utm_campaign=veed-fabric-2&prompt_id=fb-music-song-intro-ballad)**
 
 **Portrait prompt**
 
@@ -53,7 +53,7 @@ I wrote this next song in the back row of an overnight bus after three months of
 <a id="fb-music-spoken-word-verse"></a>
 ### Corner Bodega Heartbeat
 
-`VEED Fabric 2.0` · Freebeat · `9:16` · `en` · **about 27 s** · **[Try in Freebeat →](https://freebeat.ai/lip-sync-video?model=omnihuman-v2&utm_source=github&utm_medium=awesome&utm_campaign=veed-fabric-2&prompt_id=fb-music-spoken-word-verse)**
+`VEED Fabric 2.0` · Freebeat · `9:16` · `en` · **about 27 s** · **[Try in Freebeat →](https://freebeat.ai/veed-fabric-2-ai-video-generator?utm_source=github&utm_medium=awesome&utm_campaign=veed-fabric-2&prompt_id=fb-music-spoken-word-verse)**
 
 **Portrait prompt**
 
@@ -76,7 +76,7 @@ Neon buzzes over wet concrete, loose change singing in a borrowed coat. Midnight
 <a id="fb-music-tour-announcement"></a>
 ### Nine Coastal Rooms Next Month
 
-`VEED Fabric 2.0` · Freebeat · `1:1` · `en` · **about 23 s** · **[Try in Freebeat →](https://freebeat.ai/lip-sync-video?model=omnihuman-v2&utm_source=github&utm_medium=awesome&utm_campaign=veed-fabric-2&prompt_id=fb-music-tour-announcement)**
+`VEED Fabric 2.0` · Freebeat · `1:1` · `en` · **about 23 s** · **[Try in Freebeat →](https://freebeat.ai/veed-fabric-2-ai-video-generator?utm_source=github&utm_medium=awesome&utm_campaign=veed-fabric-2&prompt_id=fb-music-tour-announcement)**
 
 **Portrait prompt**
 

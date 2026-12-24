@@ -3,7 +3,7 @@
 <a id="fb-founder-hinge-rebuild"></a>
 ### Why We Rebuilt Our Latch
 
-`VEED Fabric 2.0` · Freebeat · `16:9` · `en` · **about 85 s** · **[Try in Freebeat →](https://freebeat.ai/lip-sync-video?model=omnihuman-v2&utm_source=github&utm_medium=awesome&utm_campaign=veed-fabric-2&prompt_id=fb-founder-hinge-rebuild)**
+`VEED Fabric 2.0` · Freebeat · `16:9` · `en` · **about 85 s** · **[Try in Freebeat →](https://freebeat.ai/veed-fabric-2-ai-video-generator?utm_source=github&utm_medium=awesome&utm_campaign=veed-fabric-2&prompt_id=fb-founder-hinge-rebuild)**
 
 **Portrait prompt**
 
@@ -30,7 +30,7 @@ We almost shipped our second production run last month, and then one photograph 
 <a id="fb-founder-roastery-price"></a>
 ### Honest Price Note From the Roaster
 
-`VEED Fabric 2.0` · Freebeat · `1:1` · `en` · **about 28 s** · **[Try in Freebeat →](https://freebeat.ai/lip-sync-video?model=omnihuman-v2&utm_source=github&utm_medium=awesome&utm_campaign=veed-fabric-2&prompt_id=fb-founder-roastery-price)**
+`VEED Fabric 2.0` · Freebeat · `1:1` · `en` · **about 28 s** · **[Try in Freebeat →](https://freebeat.ai/veed-fabric-2-ai-video-generator?utm_source=github&utm_medium=awesome&utm_campaign=veed-fabric-2&prompt_id=fb-founder-roastery-price)**
 
 **Portrait prompt**
 
@@ -53,7 +53,7 @@ Next Monday our whole-bean bags go up by two dollars. I wanted to tell you face 
 <a id="fb-founder-bakery-hours"></a>
 ### Closing Tuesdays, Adding Dough
 
-`VEED Fabric 2.0` · Freebeat · `9:16` · `en` · **about 25 s** · **[Try in Freebeat →](https://freebeat.ai/lip-sync-video?model=omnihuman-v2&utm_source=github&utm_medium=awesome&utm_campaign=veed-fabric-2&prompt_id=fb-founder-bakery-hours)**
+`VEED Fabric 2.0` · Freebeat · `9:16` · `en` · **about 25 s** · **[Try in Freebeat →](https://freebeat.ai/veed-fabric-2-ai-video-generator?utm_source=github&utm_medium=awesome&utm_campaign=veed-fabric-2&prompt_id=fb-founder-bakery-hours)**
 
 **Portrait prompt**
 
@@ -76,7 +76,7 @@ Quick neighborhood update before the ovens warm up. Starting next week we're clo
 <a id="fb-founder-indie-app-v2"></a>
 ### Version Two: We Deleted Fourteen Settings
 
-`VEED Fabric 2.0` · Freebeat · `16:9` · `en` · **about 25 s** · **[Try in Freebeat →](https://freebeat.ai/lip-sync-video?model=omnihuman-v2&utm_source=github&utm_medium=awesome&utm_campaign=veed-fabric-2&prompt_id=fb-founder-indie-app-v2)**
+`VEED Fabric 2.0` · Freebeat · `16:9` · `en` · **about 25 s** · **[Try in Freebeat →](https://freebeat.ai/veed-fabric-2-ai-video-generator?utm_source=github&utm_medium=awesome&utm_campaign=veed-fabric-2&prompt_id=fb-founder-indie-app-v2)**
 
 **Portrait prompt**
 

@@ -4,13 +4,13 @@
 
 > Repositório irmão · prompts de vídeo falado → **[awesome-heygen-video-prompts](https://github.com/freebeatfit/awesome-heygen-video-prompts)**
 
-<p align="center"><a href="https://freebeat.ai/lip-sync-video?model=omnihuman-v2&utm_source=github&utm_medium=awesome&utm_campaign=veed-fabric-2&prompt_id=segmind-stage-manager"><img src="previews/segmind-stage-manager.jpg" width="220" alt="Stage manager before curtain"></a> <a href="https://freebeat.ai/lip-sync-video?model=omnihuman-v2&utm_source=github&utm_medium=awesome&utm_campaign=veed-fabric-2&prompt_id=segmind-knitwear"><img src="previews/segmind-knitwear.jpg" width="220" alt="Knitwear detail in the studio"></a> <a href="https://freebeat.ai/lip-sync-video?model=omnihuman-v2&utm_source=github&utm_medium=awesome&utm_campaign=veed-fabric-2&prompt_id=segmind-lesson-narrator"><img src="previews/segmind-lesson-narrator.jpg" width="220" alt="Lesson narrator on stained glass"></a> <a href="https://freebeat.ai/lip-sync-video?model=omnihuman-v2&utm_source=github&utm_medium=awesome&utm_campaign=veed-fabric-2&prompt_id=segmind-felt-badger"><img src="previews/segmind-felt-badger.jpg" width="220" alt="Felt badger puppet explains a sett"></a></p>
+<p align="center"><a href="https://freebeat.ai/veed-fabric-2-ai-video-generator?utm_source=github&utm_medium=awesome&utm_campaign=veed-fabric-2&prompt_id=segmind-stage-manager"><img src="previews/segmind-stage-manager.jpg" width="220" alt="Stage manager before curtain"></a> <a href="https://freebeat.ai/veed-fabric-2-ai-video-generator?utm_source=github&utm_medium=awesome&utm_campaign=veed-fabric-2&prompt_id=segmind-knitwear"><img src="previews/segmind-knitwear.jpg" width="220" alt="Knitwear detail in the studio"></a> <a href="https://freebeat.ai/veed-fabric-2-ai-video-generator?utm_source=github&utm_medium=awesome&utm_campaign=veed-fabric-2&prompt_id=segmind-lesson-narrator"><img src="previews/segmind-lesson-narrator.jpg" width="220" alt="Lesson narrator on stained glass"></a> <a href="https://freebeat.ai/veed-fabric-2-ai-video-generator?utm_source=github&utm_medium=awesome&utm_campaign=veed-fabric-2&prompt_id=segmind-felt-badger"><img src="previews/segmind-felt-badger.jpg" width="220" alt="Felt badger puppet explains a sett"></a></p>
 
 **44 receitas de vídeo falado prontas para usar**
 
-**[Criar vídeo com lip sync →](https://freebeat.ai/lip-sync-video?model=omnihuman-v2&utm_source=github&utm_medium=awesome&utm_campaign=veed-fabric-2)**
+**[Criar vídeo com lip sync →](https://freebeat.ai/veed-fabric-2-ai-video-generator?utm_source=github&utm_medium=awesome&utm_campaign=veed-fabric-2)**
 
-Os links do Freebeat abrem a ferramenta de vídeo com lip sync do Freebeat, que usa OmniHuman v2 e MiniMax H3-Max Lip Sync hoje.
+Os links do Freebeat abrem a página do VEED Fabric 2.0 no Freebeat: adicione lá a sua foto e a sua gravação. O gerador da página mostra qual modelo está em uso.
 
 Uma foto e uma gravação geram um vídeo falado em uma tomada, com até 5 minutos de áudio e até 2K. O fal cobra US$ 0,10 por segundo em 720p.
 
@@ -51,8 +51,8 @@ Uma foto e uma gravação geram um vídeo falado em uma tomada, com até 5 minut
 <a id="segmind-knitwear"></a>
 ### Knitwear detail in the studio
 
-<a href="https://freebeat.ai/lip-sync-video?model=omnihuman-v2&utm_source=github&utm_medium=awesome&utm_campaign=veed-fabric-2&prompt_id=segmind-knitwear"><img src="previews/segmind-knitwear.jpg" width="260" alt="Knitwear detail in the studio"></a>
-`VEED Fabric 2.0` · [Segmind](https://www.segmind.com/models/veed-fabric-2.0) · `9:16` · `en` · `2K` · **6 s (medido)** · **[Testar no Freebeat →](https://freebeat.ai/lip-sync-video?model=omnihuman-v2&utm_source=github&utm_medium=awesome&utm_campaign=veed-fabric-2&prompt_id=segmind-knitwear)**
+<a href="https://freebeat.ai/veed-fabric-2-ai-video-generator?utm_source=github&utm_medium=awesome&utm_campaign=veed-fabric-2&prompt_id=segmind-knitwear"><img src="previews/segmind-knitwear.jpg" width="260" alt="Knitwear detail in the studio"></a>
+`VEED Fabric 2.0` · [Segmind](https://www.segmind.com/models/veed-fabric-2.0) · `9:16` · `en` · `2K` · **6 s (medido)** · **[Testar no Freebeat →](https://freebeat.ai/veed-fabric-2-ai-video-generator?utm_source=github&utm_medium=awesome&utm_campaign=veed-fabric-2&prompt_id=segmind-knitwear)**
 [Assistir ao vídeo](https://segmind-resources.s3.amazonaws.com/output/veed-fabric-2.0-example-2k-detail-vertical-c951c88e.mp4) · [Imagem de origem](https://segmind-resources.s3.amazonaws.com/input/veed-fabric-2.0-example-2k-detail-vertical-e6f7ac1a.jpg) · [Áudio de origem](https://segmind-resources.s3.amazonaws.com/input/veed-fabric-2.0-example-2k-detail-vertical-71c1ce7a.mp3)
 
 **Roteiro**
@@ -64,7 +64,7 @@ This jumper is knitted from undyed Shetland wool. No bleach, no dye. Pull the cu
 <a id="fb-cast-iron-scrubber"></a>
 ### Chainmail Scrubber Confession
 
-`VEED Fabric 2.0` · Freebeat · `9:16` · `en` · **cerca de 24 s** · **[Testar no Freebeat →](https://freebeat.ai/lip-sync-video?model=omnihuman-v2&utm_source=github&utm_medium=awesome&utm_campaign=veed-fabric-2&prompt_id=fb-cast-iron-scrubber)**
+`VEED Fabric 2.0` · Freebeat · `9:16` · `en` · **cerca de 24 s** · **[Testar no Freebeat →](https://freebeat.ai/veed-fabric-2-ai-video-generator?utm_source=github&utm_medium=awesome&utm_campaign=veed-fabric-2&prompt_id=fb-cast-iron-scrubber)**
 
 **Prompt do retrato**
 
@@ -87,7 +87,7 @@ I swore I'd never drag metal rings across my favorite cast iron. Looked reckless
 <a id="fb-foldable-camping-kettle"></a>
 ### Flat-Pack Trail Kettle
 
-`VEED Fabric 2.0` · Freebeat · `9:16` · `en` · **cerca de 24 s** · **[Testar no Freebeat →](https://freebeat.ai/lip-sync-video?model=omnihuman-v2&utm_source=github&utm_medium=awesome&utm_campaign=veed-fabric-2&prompt_id=fb-foldable-camping-kettle)**
+`VEED Fabric 2.0` · Freebeat · `9:16` · `en` · **cerca de 24 s** · **[Testar no Freebeat →](https://freebeat.ai/veed-fabric-2-ai-video-generator?utm_source=github&utm_medium=awesome&utm_campaign=veed-fabric-2&prompt_id=fb-foldable-camping-kettle)**
 
 **Prompt do retrato**
 
@@ -110,7 +110,7 @@ Cold camp coffee at six in the morning ruins a perfectly good hike. I used to le
 <a id="fb-silent-desk-fan"></a>
 ### Whisper-Quiet Desk Fan
 
-`VEED Fabric 2.0` · Freebeat · `9:16` · `en` · **cerca de 24 s** · **[Testar no Freebeat →](https://freebeat.ai/lip-sync-video?model=omnihuman-v2&utm_source=github&utm_medium=awesome&utm_campaign=veed-fabric-2&prompt_id=fb-silent-desk-fan)**
+`VEED Fabric 2.0` · Freebeat · `9:16` · `en` · **cerca de 24 s** · **[Testar no Freebeat →](https://freebeat.ai/veed-fabric-2-ai-video-generator?utm_source=github&utm_medium=awesome&utm_campaign=veed-fabric-2&prompt_id=fb-silent-desk-fan)**
 
 **Prompt do retrato**
 
@@ -133,7 +133,7 @@ My old desk fan sounded like a leaf blower every time I hit record, so I either 
 <a id="fb-magnetic-cable-tray"></a>
 ### Under-Desk Cord Tamer
 
-`VEED Fabric 2.0` · Freebeat · `1:1` · `en` · **cerca de 25 s** · **[Testar no Freebeat →](https://freebeat.ai/lip-sync-video?model=omnihuman-v2&utm_source=github&utm_medium=awesome&utm_campaign=veed-fabric-2&prompt_id=fb-magnetic-cable-tray)**
+`VEED Fabric 2.0` · Freebeat · `1:1` · `en` · **cerca de 25 s** · **[Testar no Freebeat →](https://freebeat.ai/veed-fabric-2-ai-video-generator?utm_source=github&utm_medium=awesome&utm_campaign=veed-fabric-2&prompt_id=fb-magnetic-cable-tray)**
 
 **Prompt do retrato**
 
@@ -156,7 +156,7 @@ For six years the space under my desk looked like a nest of angry black pasta. E
 <a id="fb-heel-balm-stick"></a>
 ### No-Mess Beeswax Heel Stick
 
-`VEED Fabric 2.0` · Freebeat · `9:16` · `en` · **cerca de 25 s** · **[Testar no Freebeat →](https://freebeat.ai/lip-sync-video?model=omnihuman-v2&utm_source=github&utm_medium=awesome&utm_campaign=veed-fabric-2&prompt_id=fb-heel-balm-stick)**
+`VEED Fabric 2.0` · Freebeat · `9:16` · `en` · **cerca de 25 s** · **[Testar no Freebeat →](https://freebeat.ai/veed-fabric-2-ai-video-generator?utm_source=github&utm_medium=awesome&utm_campaign=veed-fabric-2&prompt_id=fb-heel-balm-stick)**
 
 **Prompt do retrato**
 
@@ -182,7 +182,7 @@ Twelve hours on concrete bakery floors turns my heels into sandpaper by Friday. 
 <a id="fb-founder-hinge-rebuild"></a>
 ### Why We Rebuilt Our Latch
 
-`VEED Fabric 2.0` · Freebeat · `16:9` · `en` · **cerca de 85 s** · **[Testar no Freebeat →](https://freebeat.ai/lip-sync-video?model=omnihuman-v2&utm_source=github&utm_medium=awesome&utm_campaign=veed-fabric-2&prompt_id=fb-founder-hinge-rebuild)**
+`VEED Fabric 2.0` · Freebeat · `16:9` · `en` · **cerca de 85 s** · **[Testar no Freebeat →](https://freebeat.ai/veed-fabric-2-ai-video-generator?utm_source=github&utm_medium=awesome&utm_campaign=veed-fabric-2&prompt_id=fb-founder-hinge-rebuild)**
 
 **Prompt do retrato**
 
@@ -209,7 +209,7 @@ We almost shipped our second production run last month, and then one photograph 
 <a id="fb-founder-roastery-price"></a>
 ### Honest Price Note From the Roaster
 
-`VEED Fabric 2.0` · Freebeat · `1:1` · `en` · **cerca de 28 s** · **[Testar no Freebeat →](https://freebeat.ai/lip-sync-video?model=omnihuman-v2&utm_source=github&utm_medium=awesome&utm_campaign=veed-fabric-2&prompt_id=fb-founder-roastery-price)**
+`VEED Fabric 2.0` · Freebeat · `1:1` · `en` · **cerca de 28 s** · **[Testar no Freebeat →](https://freebeat.ai/veed-fabric-2-ai-video-generator?utm_source=github&utm_medium=awesome&utm_campaign=veed-fabric-2&prompt_id=fb-founder-roastery-price)**
 
 **Prompt do retrato**
 
@@ -232,7 +232,7 @@ Next Monday our whole-bean bags go up by two dollars. I wanted to tell you face 
 <a id="fb-founder-bakery-hours"></a>
 ### Closing Tuesdays, Adding Dough
 
-`VEED Fabric 2.0` · Freebeat · `9:16` · `en` · **cerca de 25 s** · **[Testar no Freebeat →](https://freebeat.ai/lip-sync-video?model=omnihuman-v2&utm_source=github&utm_medium=awesome&utm_campaign=veed-fabric-2&prompt_id=fb-founder-bakery-hours)**
+`VEED Fabric 2.0` · Freebeat · `9:16` · `en` · **cerca de 25 s** · **[Testar no Freebeat →](https://freebeat.ai/veed-fabric-2-ai-video-generator?utm_source=github&utm_medium=awesome&utm_campaign=veed-fabric-2&prompt_id=fb-founder-bakery-hours)**
 
 **Prompt do retrato**
 
@@ -255,7 +255,7 @@ Quick neighborhood update before the ovens warm up. Starting next week we're clo
 <a id="fb-founder-indie-app-v2"></a>
 ### Version Two: We Deleted Fourteen Settings
 
-`VEED Fabric 2.0` · Freebeat · `16:9` · `en` · **cerca de 25 s** · **[Testar no Freebeat →](https://freebeat.ai/lip-sync-video?model=omnihuman-v2&utm_source=github&utm_medium=awesome&utm_campaign=veed-fabric-2&prompt_id=fb-founder-indie-app-v2)**
+`VEED Fabric 2.0` · Freebeat · `16:9` · `en` · **cerca de 25 s** · **[Testar no Freebeat →](https://freebeat.ai/veed-fabric-2-ai-video-generator?utm_source=github&utm_medium=awesome&utm_campaign=veed-fabric-2&prompt_id=fb-founder-indie-app-v2)**
 
 **Prompt do retrato**
 
@@ -281,8 +281,8 @@ Every week someone emails asking when we'll bolt a chatbot or a team dashboard o
 <a id="segmind-lesson-narrator"></a>
 ### Lesson narrator on stained glass
 
-<a href="https://freebeat.ai/lip-sync-video?model=omnihuman-v2&utm_source=github&utm_medium=awesome&utm_campaign=veed-fabric-2&prompt_id=segmind-lesson-narrator"><img src="previews/segmind-lesson-narrator.jpg" width="260" alt="Lesson narrator on stained glass"></a>
-`VEED Fabric 2.0` · [Segmind](https://www.segmind.com/models/veed-fabric-2.0) · `16:9` · `en` · `720p` · **9 s (medido)** · **[Testar no Freebeat →](https://freebeat.ai/lip-sync-video?model=omnihuman-v2&utm_source=github&utm_medium=awesome&utm_campaign=veed-fabric-2&prompt_id=segmind-lesson-narrator)**
+<a href="https://freebeat.ai/veed-fabric-2-ai-video-generator?utm_source=github&utm_medium=awesome&utm_campaign=veed-fabric-2&prompt_id=segmind-lesson-narrator"><img src="previews/segmind-lesson-narrator.jpg" width="260" alt="Lesson narrator on stained glass"></a>
+`VEED Fabric 2.0` · [Segmind](https://www.segmind.com/models/veed-fabric-2.0) · `16:9` · `en` · `720p` · **9 s (medido)** · **[Testar no Freebeat →](https://freebeat.ai/veed-fabric-2-ai-video-generator?utm_source=github&utm_medium=awesome&utm_campaign=veed-fabric-2&prompt_id=segmind-lesson-narrator)**
 [Assistir ao vídeo](https://segmind-resources.s3.amazonaws.com/output/veed-fabric-2.0-example-720p-lesson-dca47efc.mp4) · [Imagem de origem](https://segmind-resources.s3.amazonaws.com/input/veed-fabric-2.0-example-720p-lesson-22b672d4.jpg) · [Áudio de origem](https://segmind-resources.s3.amazonaws.com/input/veed-fabric-2.0-example-720p-lesson-dea08dec.mp3)
 
 **Roteiro**
@@ -294,7 +294,7 @@ Before flying buttresses, big windows meant weak walls. Brace the wall from outs
 <a id="fb-lesson-wet-sand-physics"></a>
 ### Why Wet Sand Turns Pale Under Your Foot
 
-`VEED Fabric 2.0` · Freebeat · `16:9` · `en` · **cerca de 85 s** · **[Testar no Freebeat →](https://freebeat.ai/lip-sync-video?model=omnihuman-v2&utm_source=github&utm_medium=awesome&utm_campaign=veed-fabric-2&prompt_id=fb-lesson-wet-sand-physics)**
+`VEED Fabric 2.0` · Freebeat · `16:9` · `en` · **cerca de 85 s** · **[Testar no Freebeat →](https://freebeat.ai/veed-fabric-2-ai-video-generator?utm_source=github&utm_medium=awesome&utm_campaign=veed-fabric-2&prompt_id=fb-lesson-wet-sand-physics)**
 
 **Prompt do retrato**
 
@@ -321,7 +321,7 @@ Next time you walk barefoot near the surf, watch the wet sand right around your 
 <a id="fb-lesson-octopus-hearts"></a>
 ### Why Octopuses Hate Swimming
 
-`VEED Fabric 2.0` · Freebeat · `9:16` · `en` · **cerca de 79 s** · **[Testar no Freebeat →](https://freebeat.ai/lip-sync-video?model=omnihuman-v2&utm_source=github&utm_medium=awesome&utm_campaign=veed-fabric-2&prompt_id=fb-lesson-octopus-hearts)**
+`VEED Fabric 2.0` · Freebeat · `9:16` · `en` · **cerca de 79 s** · **[Testar no Freebeat →](https://freebeat.ai/veed-fabric-2-ai-video-generator?utm_source=github&utm_medium=awesome&utm_campaign=veed-fabric-2&prompt_id=fb-lesson-octopus-hearts)**
 
 **Prompt do retrato**
 
@@ -348,7 +348,7 @@ If you ever watch an octopus in a tide pool, you'll notice it almost always craw
 <a id="fb-lesson-onion-tears"></a>
 ### The Real Reason Onions Make You Cry
 
-`VEED Fabric 2.0` · Freebeat · `9:16` · `en` · **cerca de 30 s** · **[Testar no Freebeat →](https://freebeat.ai/lip-sync-video?model=omnihuman-v2&utm_source=github&utm_medium=awesome&utm_campaign=veed-fabric-2&prompt_id=fb-lesson-onion-tears)**
+`VEED Fabric 2.0` · Freebeat · `9:16` · `en` · **cerca de 30 s** · **[Testar no Freebeat →](https://freebeat.ai/veed-fabric-2-ai-video-generator?utm_source=github&utm_medium=awesome&utm_campaign=veed-fabric-2&prompt_id=fb-lesson-onion-tears)**
 
 **Prompt do retrato**
 
@@ -371,7 +371,7 @@ Chewing gum while chopping onions won't save you, and nothing about crying means
 <a id="fb-lesson-coffee-bloom"></a>
 ### Why Fresh Coffee Grounds Puff Up
 
-`VEED Fabric 2.0` · Freebeat · `1:1` · `en` · **cerca de 29 s** · **[Testar no Freebeat →](https://freebeat.ai/lip-sync-video?model=omnihuman-v2&utm_source=github&utm_medium=awesome&utm_campaign=veed-fabric-2&prompt_id=fb-lesson-coffee-bloom)**
+`VEED Fabric 2.0` · Freebeat · `1:1` · `en` · **cerca de 29 s** · **[Testar no Freebeat →](https://freebeat.ai/veed-fabric-2-ai-video-generator?utm_source=github&utm_medium=awesome&utm_campaign=veed-fabric-2&prompt_id=fb-lesson-coffee-bloom)**
 
 **Prompt do retrato**
 
@@ -394,7 +394,7 @@ Ever notice how freshly ground coffee puffs up like a muffin top the second hot 
 <a id="fb-lesson-thunder-rumble"></a>
 ### Why Thunder Rolls Instead of Cracking
 
-`VEED Fabric 2.0` · Freebeat · `16:9` · `en` · **cerca de 26 s** · **[Testar no Freebeat →](https://freebeat.ai/lip-sync-video?model=omnihuman-v2&utm_source=github&utm_medium=awesome&utm_campaign=veed-fabric-2&prompt_id=fb-lesson-thunder-rumble)**
+`VEED Fabric 2.0` · Freebeat · `16:9` · `en` · **cerca de 26 s** · **[Testar no Freebeat →](https://freebeat.ai/veed-fabric-2-ai-video-generator?utm_source=github&utm_medium=awesome&utm_campaign=veed-fabric-2&prompt_id=fb-lesson-thunder-rumble)**
 
 **Prompt do retrato**
 
@@ -420,8 +420,8 @@ Lightning heats the air around it hotter than the surface of the sun in a split 
 <a id="segmind-stage-manager"></a>
 ### Stage manager before curtain
 
-<a href="https://freebeat.ai/lip-sync-video?model=omnihuman-v2&utm_source=github&utm_medium=awesome&utm_campaign=veed-fabric-2&prompt_id=segmind-stage-manager"><img src="previews/segmind-stage-manager.jpg" width="260" alt="Stage manager before curtain"></a>
-`VEED Fabric 2.0` · [Segmind](https://www.segmind.com/models/veed-fabric-2.0) · `16:9` · `en` · `1080p` · **9 s (medido)** · **[Testar no Freebeat →](https://freebeat.ai/lip-sync-video?model=omnihuman-v2&utm_source=github&utm_medium=awesome&utm_campaign=veed-fabric-2&prompt_id=segmind-stage-manager)**
+<a href="https://freebeat.ai/veed-fabric-2-ai-video-generator?utm_source=github&utm_medium=awesome&utm_campaign=veed-fabric-2&prompt_id=segmind-stage-manager"><img src="previews/segmind-stage-manager.jpg" width="260" alt="Stage manager before curtain"></a>
+`VEED Fabric 2.0` · [Segmind](https://www.segmind.com/models/veed-fabric-2.0) · `16:9` · `en` · `1080p` · **9 s (medido)** · **[Testar no Freebeat →](https://freebeat.ai/veed-fabric-2-ai-video-generator?utm_source=github&utm_medium=awesome&utm_campaign=veed-fabric-2&prompt_id=segmind-stage-manager)**
 [Assistir ao vídeo](https://segmind-resources.s3.amazonaws.com/output/veed-fabric-2.0-example-output-88c606f8.mp4) · [Imagem de origem](https://segmind-resources.s3.amazonaws.com/input/veed-fabric-2.0-input-stage-manager-f3aa7c9a.jpg) · [Áudio de origem](https://segmind-resources.s3.amazonaws.com/input/veed-fabric-2.0-input-five-minute-call-f9c198aa.mp3)
 
 **Roteiro**
@@ -433,8 +433,8 @@ Five minutes to curtain! Brass bell and bread basket are on the props table. May
 <a id="segmind-felt-badger"></a>
 ### Felt badger puppet explains a sett
 
-<a href="https://freebeat.ai/lip-sync-video?model=omnihuman-v2&utm_source=github&utm_medium=awesome&utm_campaign=veed-fabric-2&prompt_id=segmind-felt-badger"><img src="previews/segmind-felt-badger.jpg" width="260" alt="Felt badger puppet explains a sett"></a>
-`VEED Fabric 2.0` · [Segmind](https://www.segmind.com/models/veed-fabric-2.0) · `1:1` · `en` · `1080p` · **6 s (medido)** · **[Testar no Freebeat →](https://freebeat.ai/lip-sync-video?model=omnihuman-v2&utm_source=github&utm_medium=awesome&utm_campaign=veed-fabric-2&prompt_id=segmind-felt-badger)**
+<a href="https://freebeat.ai/veed-fabric-2-ai-video-generator?utm_source=github&utm_medium=awesome&utm_campaign=veed-fabric-2&prompt_id=segmind-felt-badger"><img src="previews/segmind-felt-badger.jpg" width="260" alt="Felt badger puppet explains a sett"></a>
+`VEED Fabric 2.0` · [Segmind](https://www.segmind.com/models/veed-fabric-2.0) · `1:1` · `en` · `1080p` · **6 s (medido)** · **[Testar no Freebeat →](https://freebeat.ai/veed-fabric-2-ai-video-generator?utm_source=github&utm_medium=awesome&utm_campaign=veed-fabric-2&prompt_id=segmind-felt-badger)**
 [Assistir ao vídeo](https://segmind-resources.s3.amazonaws.com/output/veed-fabric-2.0-example-puppet-character-square-44a746aa.mp4) · [Imagem de origem](https://segmind-resources.s3.amazonaws.com/input/veed-fabric-2.0-example-puppet-character-square-9aae472e.jpg) · [Áudio de origem](https://segmind-resources.s3.amazonaws.com/input/veed-fabric-2.0-example-puppet-character-square-04d869fe.mp3)
 
 **Roteiro**
@@ -446,7 +446,7 @@ Badgers dig the biggest burrows in the whole wood. Some setts are a hundred year
 <a id="fb-story-laundromat-brass-key"></a>
 ### Machine Four and the Brass Key
 
-`VEED Fabric 2.0` · Freebeat · `16:9` · `en` · **cerca de 91 s** · **[Testar no Freebeat →](https://freebeat.ai/lip-sync-video?model=omnihuman-v2&utm_source=github&utm_medium=awesome&utm_campaign=veed-fabric-2&prompt_id=fb-story-laundromat-brass-key)**
+`VEED Fabric 2.0` · Freebeat · `16:9` · `en` · **cerca de 91 s** · **[Testar no Freebeat →](https://freebeat.ai/veed-fabric-2-ai-video-generator?utm_source=github&utm_medium=awesome&utm_campaign=veed-fabric-2&prompt_id=fb-story-laundromat-brass-key)**
 
 **Prompt do retrato**
 
@@ -473,7 +473,7 @@ People leave strange things inside washing machines when it's past midnight. Sin
 <a id="fb-story-dented-pocket-watch"></a>
 ### The Dent I Refused to Polish
 
-`VEED Fabric 2.0` · Freebeat · `16:9` · `en` · **cerca de 92 s** · **[Testar no Freebeat →](https://freebeat.ai/lip-sync-video?model=omnihuman-v2&utm_source=github&utm_medium=awesome&utm_campaign=veed-fabric-2&prompt_id=fb-story-dented-pocket-watch)**
+`VEED Fabric 2.0` · Freebeat · `16:9` · `en` · **cerca de 92 s** · **[Testar no Freebeat →](https://freebeat.ai/veed-fabric-2-ai-video-generator?utm_source=github&utm_medium=awesome&utm_campaign=veed-fabric-2&prompt_id=fb-story-dented-pocket-watch)**
 
 **Prompt do retrato**
 
@@ -500,7 +500,7 @@ Almost everyone who slides an heirloom across my bench asks the exact same thing
 <a id="fb-story-elevator-stranger"></a>
 ### Eleven Minutes With a Birthday Cake
 
-`VEED Fabric 2.0` · Freebeat · `9:16` · `en` · **cerca de 27 s** · **[Testar no Freebeat →](https://freebeat.ai/lip-sync-video?model=omnihuman-v2&utm_source=github&utm_medium=awesome&utm_campaign=veed-fabric-2&prompt_id=fb-story-elevator-stranger)**
+`VEED Fabric 2.0` · Freebeat · `9:16` · `en` · **cerca de 27 s** · **[Testar no Freebeat →](https://freebeat.ai/veed-fabric-2-ai-video-generator?utm_source=github&utm_medium=awesome&utm_campaign=veed-fabric-2&prompt_id=fb-story-elevator-stranger)**
 
 **Prompt do retrato**
 
@@ -523,7 +523,7 @@ Got stuck between floors nine and ten for eleven minutes tonight with a total st
 <a id="fb-story-bus-driver-last-stop"></a>
 ### The Midnight Route Regulars
 
-`VEED Fabric 2.0` · Freebeat · `9:16` · `en` · **cerca de 26 s** · **[Testar no Freebeat →](https://freebeat.ai/lip-sync-video?model=omnihuman-v2&utm_source=github&utm_medium=awesome&utm_campaign=veed-fabric-2&prompt_id=fb-story-bus-driver-last-stop)**
+`VEED Fabric 2.0` · Freebeat · `9:16` · `en` · **cerca de 26 s** · **[Testar no Freebeat →](https://freebeat.ai/veed-fabric-2-ai-video-generator?utm_source=github&utm_medium=awesome&utm_campaign=veed-fabric-2&prompt_id=fb-story-bus-driver-last-stop)**
 
 **Prompt do retrato**
 
@@ -546,7 +546,7 @@ Everybody assumes driving the midnight bus is the loneliest shift in town. Hones
 <a id="fb-story-attic-chess-set"></a>
 ### The Unfinished Napkin Game
 
-`VEED Fabric 2.0` · Freebeat · `1:1` · `en` · **cerca de 28 s** · **[Testar no Freebeat →](https://freebeat.ai/lip-sync-video?model=omnihuman-v2&utm_source=github&utm_medium=awesome&utm_campaign=veed-fabric-2&prompt_id=fb-story-attic-chess-set)**
+`VEED Fabric 2.0` · Freebeat · `1:1` · `en` · **cerca de 28 s** · **[Testar no Freebeat →](https://freebeat.ai/veed-fabric-2-ai-video-generator?utm_source=github&utm_medium=awesome&utm_campaign=veed-fabric-2&prompt_id=fb-story-attic-chess-set)**
 
 **Prompt do retrato**
 
@@ -572,7 +572,7 @@ I bought a chipped walnut chess box at a porch sale for eight bucks because the 
 <a id="fb-mascot-felt-pigeon-briefing"></a>
 ### Rookie Pigeon Patio Orientation
 
-`VEED Fabric 2.0` · Freebeat · `16:9` · `en` · **cerca de 80 s** · **[Testar no Freebeat →](https://freebeat.ai/lip-sync-video?model=omnihuman-v2&utm_source=github&utm_medium=awesome&utm_campaign=veed-fabric-2&prompt_id=fb-mascot-felt-pigeon-briefing)**
+`VEED Fabric 2.0` · Freebeat · `16:9` · `en` · **cerca de 80 s** · **[Testar no Freebeat →](https://freebeat.ai/veed-fabric-2-ai-video-generator?utm_source=github&utm_medium=awesome&utm_campaign=veed-fabric-2&prompt_id=fb-mascot-felt-pigeon-briefing)**
 
 **Prompt do retrato**
 
@@ -599,7 +599,7 @@ Gruff 50-something New Jersey street-smart baritone, snappy sergeant cadence. Sn
 <a id="fb-mascot-terracotta-teapot"></a>
 ### Stop Boiling Your Green Tea
 
-`VEED Fabric 2.0` · Freebeat · `1:1` · `en` · **cerca de 25 s** · **[Testar no Freebeat →](https://freebeat.ai/lip-sync-video?model=omnihuman-v2&utm_source=github&utm_medium=awesome&utm_campaign=veed-fabric-2&prompt_id=fb-mascot-terracotta-teapot)**
+`VEED Fabric 2.0` · Freebeat · `1:1` · `en` · **cerca de 25 s** · **[Testar no Freebeat →](https://freebeat.ai/veed-fabric-2-ai-video-generator?utm_source=github&utm_medium=awesome&utm_campaign=veed-fabric-2&prompt_id=fb-mascot-terracotta-teapot)**
 
 **Prompt do retrato**
 
@@ -622,7 +622,7 @@ Polite 60-year-old British clay-character tenor, soothing unhurried tempo. Cluck
 <a id="fb-mascot-origami-fox"></a>
 ### Life Tips From a Paper Fox
 
-`VEED Fabric 2.0` · Freebeat · `9:16` · `en` · **cerca de 25 s** · **[Testar no Freebeat →](https://freebeat.ai/lip-sync-video?model=omnihuman-v2&utm_source=github&utm_medium=awesome&utm_campaign=veed-fabric-2&prompt_id=fb-mascot-origami-fox)**
+`VEED Fabric 2.0` · Freebeat · `9:16` · `en` · **cerca de 25 s** · **[Testar no Freebeat →](https://freebeat.ai/veed-fabric-2-ai-video-generator?utm_source=github&utm_medium=awesome&utm_campaign=veed-fabric-2&prompt_id=fb-mascot-origami-fox)**
 
 **Prompt do retrato**
 
@@ -645,7 +645,7 @@ Being made of crisp orange paper sounds classy until someone sets an iced drink 
 <a id="fb-mascot-sock-puppet-dragon"></a>
 ### Confessions of a Radiator Dragon
 
-`VEED Fabric 2.0` · Freebeat · `9:16` · `en` · **cerca de 22 s** · **[Testar no Freebeat →](https://freebeat.ai/lip-sync-video?model=omnihuman-v2&utm_source=github&utm_medium=awesome&utm_campaign=veed-fabric-2&prompt_id=fb-mascot-sock-puppet-dragon)**
+`VEED Fabric 2.0` · Freebeat · `9:16` · `en` · **cerca de 22 s** · **[Testar no Freebeat →](https://freebeat.ai/veed-fabric-2-ai-video-generator?utm_source=github&utm_medium=awesome&utm_campaign=veed-fabric-2&prompt_id=fb-mascot-sock-puppet-dragon)**
 
 **Prompt do retrato**
 
@@ -668,7 +668,7 @@ Playful cartoon baritone shifting to squeaky sheepish tenor, energetic theatrica
 <a id="fb-mascot-watercolor-cactus"></a>
 ### Pep Talk From the Windowsill
 
-`VEED Fabric 2.0` · Freebeat · `1:1` · `en` · **cerca de 27 s** · **[Testar no Freebeat →](https://freebeat.ai/lip-sync-video?model=omnihuman-v2&utm_source=github&utm_medium=awesome&utm_campaign=veed-fabric-2&prompt_id=fb-mascot-watercolor-cactus)**
+`VEED Fabric 2.0` · Freebeat · `1:1` · `en` · **cerca de 27 s** · **[Testar no Freebeat →](https://freebeat.ai/veed-fabric-2-ai-video-generator?utm_source=github&utm_medium=awesome&utm_campaign=veed-fabric-2&prompt_id=fb-mascot-watercolor-cactus)**
 
 **Prompt do retrato**
 
@@ -694,7 +694,7 @@ Warm 40-something desert-drawl alto, gentle unhurried sway. Chuckles softly on "
 <a id="fb-music-radiator-lyric-story"></a>
 ### The Three A.M. Radiator Chorus
 
-`VEED Fabric 2.0` · Freebeat · `16:9` · `en` · **cerca de 85 s** · **[Testar no Freebeat →](https://freebeat.ai/lip-sync-video?model=omnihuman-v2&utm_source=github&utm_medium=awesome&utm_campaign=veed-fabric-2&prompt_id=fb-music-radiator-lyric-story)**
+`VEED Fabric 2.0` · Freebeat · `16:9` · `en` · **cerca de 85 s** · **[Testar no Freebeat →](https://freebeat.ai/veed-fabric-2-ai-video-generator?utm_source=github&utm_medium=awesome&utm_campaign=veed-fabric-2&prompt_id=fb-music-radiator-lyric-story)**
 
 **Prompt do retrato**
 
@@ -721,7 +721,7 @@ I spent two solid weeks trying to write the chorus for this song, and every sing
 <a id="fb-music-song-intro-ballad"></a>
 ### Before You Press Play on Track Four
 
-`VEED Fabric 2.0` · Freebeat · `9:16` · `en` · **cerca de 27 s** · **[Testar no Freebeat →](https://freebeat.ai/lip-sync-video?model=omnihuman-v2&utm_source=github&utm_medium=awesome&utm_campaign=veed-fabric-2&prompt_id=fb-music-song-intro-ballad)**
+`VEED Fabric 2.0` · Freebeat · `9:16` · `en` · **cerca de 27 s** · **[Testar no Freebeat →](https://freebeat.ai/veed-fabric-2-ai-video-generator?utm_source=github&utm_medium=awesome&utm_campaign=veed-fabric-2&prompt_id=fb-music-song-intro-ballad)**
 
 **Prompt do retrato**
 
@@ -744,7 +744,7 @@ I wrote this next song in the back row of an overnight bus after three months of
 <a id="fb-music-spoken-word-verse"></a>
 ### Corner Bodega Heartbeat
 
-`VEED Fabric 2.0` · Freebeat · `9:16` · `en` · **cerca de 27 s** · **[Testar no Freebeat →](https://freebeat.ai/lip-sync-video?model=omnihuman-v2&utm_source=github&utm_medium=awesome&utm_campaign=veed-fabric-2&prompt_id=fb-music-spoken-word-verse)**
+`VEED Fabric 2.0` · Freebeat · `9:16` · `en` · **cerca de 27 s** · **[Testar no Freebeat →](https://freebeat.ai/veed-fabric-2-ai-video-generator?utm_source=github&utm_medium=awesome&utm_campaign=veed-fabric-2&prompt_id=fb-music-spoken-word-verse)**
 
 **Prompt do retrato**
 
@@ -767,7 +767,7 @@ Neon buzzes over wet concrete, loose change singing in a borrowed coat. Midnight
 <a id="fb-music-tour-announcement"></a>
 ### Nine Coastal Rooms Next Month
 
-`VEED Fabric 2.0` · Freebeat · `1:1` · `en` · **cerca de 23 s** · **[Testar no Freebeat →](https://freebeat.ai/lip-sync-video?model=omnihuman-v2&utm_source=github&utm_medium=awesome&utm_campaign=veed-fabric-2&prompt_id=fb-music-tour-announcement)**
+`VEED Fabric 2.0` · Freebeat · `1:1` · `en` · **cerca de 23 s** · **[Testar no Freebeat →](https://freebeat.ai/veed-fabric-2-ai-video-generator?utm_source=github&utm_medium=awesome&utm_campaign=veed-fabric-2&prompt_id=fb-music-tour-announcement)**
 
 **Prompt do retrato**
 
@@ -793,7 +793,7 @@ Last October I promised myself a quiet year off to learn woodworking. Turns out 
 <a id="fb-greeting-grandma-birthday"></a>
 ### Grandma&#x27;s Twenty-Fifth Birthday Note
 
-`VEED Fabric 2.0` · Freebeat · `9:16` · `en` · **cerca de 25 s** · **[Testar no Freebeat →](https://freebeat.ai/lip-sync-video?model=omnihuman-v2&utm_source=github&utm_medium=awesome&utm_campaign=veed-fabric-2&prompt_id=fb-greeting-grandma-birthday)**
+`VEED Fabric 2.0` · Freebeat · `9:16` · `en` · **cerca de 25 s** · **[Testar no Freebeat →](https://freebeat.ai/veed-fabric-2-ai-video-generator?utm_source=github&utm_medium=awesome&utm_campaign=veed-fabric-2&prompt_id=fb-greeting-grandma-birthday)**
 
 **Prompt do retrato**
 
@@ -816,7 +816,7 @@ Happy twenty-fifth birthday, sweetheart. I baked your favorite sweet buns this m
 <a id="fb-greeting-wedding-toast-proxy"></a>
 ### Long-Distance Best Friend Toast
 
-`VEED Fabric 2.0` · Freebeat · `16:9` · `en` · **cerca de 26 s** · **[Testar no Freebeat →](https://freebeat.ai/lip-sync-video?model=omnihuman-v2&utm_source=github&utm_medium=awesome&utm_campaign=veed-fabric-2&prompt_id=fb-greeting-wedding-toast-proxy)**
+`VEED Fabric 2.0` · Freebeat · `16:9` · `en` · **cerca de 26 s** · **[Testar no Freebeat →](https://freebeat.ai/veed-fabric-2-ai-video-generator?utm_source=github&utm_medium=awesome&utm_campaign=veed-fabric-2&prompt_id=fb-greeting-wedding-toast-proxy)**
 
 **Prompt do retrato**
 
@@ -839,7 +839,7 @@ I'm so sorry a burst airport water main stranded me three time zones away from y
 <a id="fb-greeting-new-neighbor-welcome"></a>
 ### Plum Jam From Next Door
 
-`VEED Fabric 2.0` · Freebeat · `1:1` · `en` · **cerca de 26 s** · **[Testar no Freebeat →](https://freebeat.ai/lip-sync-video?model=omnihuman-v2&utm_source=github&utm_medium=awesome&utm_campaign=veed-fabric-2&prompt_id=fb-greeting-new-neighbor-welcome)**
+`VEED Fabric 2.0` · Freebeat · `1:1` · `en` · **cerca de 26 s** · **[Testar no Freebeat →](https://freebeat.ai/veed-fabric-2-ai-video-generator?utm_source=github&utm_medium=awesome&utm_campaign=veed-fabric-2&prompt_id=fb-greeting-new-neighbor-welcome)**
 
 **Prompt do retrato**
 
@@ -862,7 +862,7 @@ Welcome to the block! I saw the moving truck pull out an hour ago and figured th
 <a id="fb-greeting-graduation-pep"></a>
 ### Uncle&#x27;s Graduation Morning Message
 
-`VEED Fabric 2.0` · Freebeat · `9:16` · `en` · **cerca de 25 s** · **[Testar no Freebeat →](https://freebeat.ai/lip-sync-video?model=omnihuman-v2&utm_source=github&utm_medium=awesome&utm_campaign=veed-fabric-2&prompt_id=fb-greeting-graduation-pep)**
+`VEED Fabric 2.0` · Freebeat · `9:16` · `en` · **cerca de 25 s** · **[Testar no Freebeat →](https://freebeat.ai/veed-fabric-2-ai-video-generator?utm_source=github&utm_medium=awesome&utm_campaign=veed-fabric-2&prompt_id=fb-greeting-graduation-pep)**
 
 **Prompt do retrato**
 
@@ -888,7 +888,7 @@ You really did it, kiddo. Watching you walk across that stage today is going to 
 <a id="fb-host-marathon-finish"></a>
 ### Rain-Soaked Finish Line Report
 
-`VEED Fabric 2.0` · Freebeat · `16:9` · `en` · **cerca de 27 s** · **[Testar no Freebeat →](https://freebeat.ai/lip-sync-video?model=omnihuman-v2&utm_source=github&utm_medium=awesome&utm_campaign=veed-fabric-2&prompt_id=fb-host-marathon-finish)**
+`VEED Fabric 2.0` · Freebeat · `16:9` · `en` · **cerca de 27 s** · **[Testar no Freebeat →](https://freebeat.ai/veed-fabric-2-ai-video-generator?utm_source=github&utm_medium=awesome&utm_campaign=veed-fabric-2&prompt_id=fb-host-marathon-finish)**
 
 **Prompt do retrato**
 
@@ -911,7 +911,7 @@ What a finish down here by the water! Freezing drizzle, a stiff headwind off the
 <a id="fb-host-night-market-live"></a>
 ### Night Market Street Bite Tour
 
-`VEED Fabric 2.0` · Freebeat · `9:16` · `en` · **cerca de 24 s** · **[Testar no Freebeat →](https://freebeat.ai/lip-sync-video?model=omnihuman-v2&utm_source=github&utm_medium=awesome&utm_campaign=veed-fabric-2&prompt_id=fb-host-night-market-live)**
+`VEED Fabric 2.0` · Freebeat · `9:16` · `en` · **cerca de 24 s** · **[Testar no Freebeat →](https://freebeat.ai/veed-fabric-2-ai-video-generator?utm_source=github&utm_medium=awesome&utm_campaign=veed-fabric-2&prompt_id=fb-host-night-market-live)**
 
 **Prompt do retrato**
 
@@ -934,7 +934,7 @@ Can you smell the charcoal through the screen yet? Three blocks of sizzling scal
 <a id="fb-host-robotics-finals"></a>
 ### Pit-Crew Comeback at the Finals
 
-`VEED Fabric 2.0` · Freebeat · `16:9` · `en` · **cerca de 25 s** · **[Testar no Freebeat →](https://freebeat.ai/lip-sync-video?model=omnihuman-v2&utm_source=github&utm_medium=awesome&utm_campaign=veed-fabric-2&prompt_id=fb-host-robotics-finals)**
+`VEED Fabric 2.0` · Freebeat · `16:9` · `en` · **cerca de 25 s** · **[Testar no Freebeat →](https://freebeat.ai/veed-fabric-2-ai-video-generator?utm_source=github&utm_medium=awesome&utm_campaign=veed-fabric-2&prompt_id=fb-host-robotics-finals)**
 
 **Prompt do retrato**
 
@@ -957,7 +957,7 @@ Two minutes left on the arena clock and nobody in these bleachers is sitting dow
 <a id="fb-host-harbor-weather-brief"></a>
 ### Sunrise Marina Weather Check
 
-`VEED Fabric 2.0` · Freebeat · `1:1` · `en` · **cerca de 27 s** · **[Testar no Freebeat →](https://freebeat.ai/lip-sync-video?model=omnihuman-v2&utm_source=github&utm_medium=awesome&utm_campaign=veed-fabric-2&prompt_id=fb-host-harbor-weather-brief)**
+`VEED Fabric 2.0` · Freebeat · `1:1` · `en` · **cerca de 27 s** · **[Testar no Freebeat →](https://freebeat.ai/veed-fabric-2-ai-video-generator?utm_source=github&utm_medium=awesome&utm_campaign=veed-fabric-2&prompt_id=fb-host-harbor-weather-brief)**
 
 **Prompt do retrato**
 
@@ -983,7 +983,7 @@ Good morning from the pier. Right now the harbor is flat as glass with a light e
 <a id="fb-multi-es-tapas-tip"></a>
 ### Secreto de Barra: Gambas al Ajillo
 
-`VEED Fabric 2.0` · Freebeat · `9:16` · `es` · **cerca de 23 s** · **[Testar no Freebeat →](https://freebeat.ai/lip-sync-video?model=omnihuman-v2&utm_source=github&utm_medium=awesome&utm_campaign=veed-fabric-2&prompt_id=fb-multi-es-tapas-tip)**
+`VEED Fabric 2.0` · Freebeat · `9:16` · `es` · **cerca de 23 s** · **[Testar no Freebeat →](https://freebeat.ai/veed-fabric-2-ai-video-generator?utm_source=github&utm_medium=awesome&utm_campaign=veed-fabric-2&prompt_id=fb-multi-es-tapas-tip)**
 
 **Prompt do retrato**
 
@@ -1012,7 +1012,7 @@ Hey, a bar-counter secret almost nobody respects at home. For great garlic shrim
 <a id="fb-multi-pt-feira-pastel"></a>
 ### Pastel Quentinho de Domingo na Feira
 
-`VEED Fabric 2.0` · Freebeat · `9:16` · `pt` · **cerca de 22 s** · **[Testar no Freebeat →](https://freebeat.ai/lip-sync-video?model=omnihuman-v2&utm_source=github&utm_medium=awesome&utm_campaign=veed-fabric-2&prompt_id=fb-multi-pt-feira-pastel)**
+`VEED Fabric 2.0` · Freebeat · `9:16` · `pt` · **cerca de 22 s** · **[Testar no Freebeat →](https://freebeat.ai/veed-fabric-2-ai-video-generator?utm_source=github&utm_medium=awesome&utm_campaign=veed-fabric-2&prompt_id=fb-multi-pt-feira-pastel)**
 
 **Prompt do retrato**
 
@@ -1041,7 +1041,7 @@ Everyone, just look at this crisp pastry coming fresh out of the fryer right now
 <a id="fb-multi-ja-rainy-bookshop"></a>
 ### Rainy Afternoon at the Bookshop
 
-`VEED Fabric 2.0` · Freebeat · `1:1` · `ja` · **cerca de 21 s** · **[Testar no Freebeat →](https://freebeat.ai/lip-sync-video?model=omnihuman-v2&utm_source=github&utm_medium=awesome&utm_campaign=veed-fabric-2&prompt_id=fb-multi-ja-rainy-bookshop)**
+`VEED Fabric 2.0` · Freebeat · `1:1` · `ja` · **cerca de 21 s** · **[Testar no Freebeat →](https://freebeat.ai/veed-fabric-2-ai-video-generator?utm_source=github&utm_medium=awesome&utm_campaign=veed-fabric-2&prompt_id=fb-multi-ja-rainy-bookshop)**
 
 **Prompt do retrato**
 
@@ -1070,7 +1070,7 @@ A rainy afternoon is really the best time to step into a secondhand bookshop, is
 <a id="fb-multi-ko-late-night-ramyeon"></a>
 ### Eleven P.M. Studio Noodles
 
-`VEED Fabric 2.0` · Freebeat · `9:16` · `ko` · **cerca de 16 s** · **[Testar no Freebeat →](https://freebeat.ai/lip-sync-video?model=omnihuman-v2&utm_source=github&utm_medium=awesome&utm_campaign=veed-fabric-2&prompt_id=fb-multi-ko-late-night-ramyeon)**
+`VEED Fabric 2.0` · Freebeat · `9:16` · `ko` · **cerca de 16 s** · **[Testar no Freebeat →](https://freebeat.ai/veed-fabric-2-ai-video-generator?utm_source=github&utm_medium=awesome&utm_campaign=veed-fabric-2&prompt_id=fb-multi-ko-late-night-ramyeon)**
 
 **Prompt do retrato**
 
